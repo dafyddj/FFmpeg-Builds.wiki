@@ -1,5 +1,5 @@
 # Latest Autobuilds
 
-[win64-gpl-6.0](https://github.com/dafyddj/FFmpeg-Builds/releases/download/autobuild-2023-08-03-13-46/ffmpeg-n6.0-32-gd4a7a6e7fa-win64-gpl-6.0.zip)
+[win64-gpl-6.0](https://github.com/dafyddj/FFmpeg-Builds/releases/download/autobuild-2023-08-04-10-51/ffmpeg-n6.0-32-gd4a7a6e7fa-win64-gpl-6.0.zip)
 
-[win64-gpl](https://github.com/dafyddj/FFmpeg-Builds/releases/download/autobuild-2023-08-03-13-46/ffmpeg-N-111667-g80cc9b81de-win64-gpl.zip)
+[win64-gpl](https://github.com/dafyddj/FFmpeg-Builds/releases/download/autobuild-2023-08-04-10-51/ffmpeg-N-111680-g802d2d1f02-win64-gpl.zip)
